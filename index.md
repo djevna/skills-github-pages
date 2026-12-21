@@ -12,4 +12,4 @@ My approach to floral design balances 3 key areas:
 1. Where is it going to be?
 
 ## My portfolio
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSSL-LbDvCr9EQnEwbxZZOlI_0tt8edRcJ9VJ5FvAsO8CN2mBkLNIhUHaNO9v0lNsiRMmoObXH_Kf3n/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="480" height="299" allowfullscreen="true"></iframe>
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSSL-LbDvCr9EQnEwbxZZOlI_0tt8edRcJ9VJ5FvAsO8CN2mBkLNIhUHaNO9v0lNsiRMmoObXH_Kf3n/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="642" height="399" allowfullscreen="true"></iframe>
